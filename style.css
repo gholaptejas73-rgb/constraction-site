@@ -1,0 +1,57 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+video{
+    width: 100%;   
+}
+.dec{
+    background-color: #13131362;
+}
+
+.dec h1{
+    font-size: 5rem;
+}
+
+.bg-grey{
+    background-color: gray;
+}
+
+#footer h1{
+    margin: 3rem;
+    background-color: #13131362;
+    color: white;
+    text-align: center;
+}
+@media screen and (max-width:769px) {
+    .dec h1{
+        font-size: 2rem;
+    }
+    .dec p{
+        width: 75% !important;
+        font-size: 0.8rem !important;
+    }
+}
+
+@media screen and (max-width:428px) {
+ .dec h1{
+        font-size: 1rem;
+    }
+    .dec p{
+        width: 50% !important;
+        font-size: 0.8rem !important;
+    }
+    
+}
+@media screen and (max-width:323px) {
+ .dec h1{
+        font-size: 1rem;
+    }
+    .dec p{
+        width: 25% !important;
+        font-size: 0.3rem !important;
+    }
+    
+    
+}
